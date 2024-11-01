@@ -1,4 +1,4 @@
-Welcome to the wiq_uo17919 wiki!
+Welcome to the wiq_7 wiki!
 
 # [Architectural Decision Record](https://github.com/Arquisoft/wiq_7/wiki/Architectural-Decision-Record-(ADR))
 
