@@ -1,0 +1,13 @@
+# ADR1: Use React for Frontend Development
+
+# ADR2: Use MongoDB for Database Management
+
+# ADR3: Image Storage Strategy
+
+Three options were evaluated for storing images in our application:
+
+- Storing Wikidata URLs in MongoDB.
+- Storing the images directly in MongoDB.
+- Storing images on the application server and saving the image paths in MongoDB.
+
+After careful consideration, we have selected the third option: storing images on the application server and maintaining the image paths in MongoDB. We believe this approach is more efficient and reduces our dependency on third-party services like Wikidata.
