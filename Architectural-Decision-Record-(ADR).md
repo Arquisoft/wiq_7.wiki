@@ -4,7 +4,13 @@ This course provided the basis for our frontend development: [Mern](https://gith
 
 ## ADR2: Use MongoDB for Database Management
 
-## ADR3: Image Storage Strategy
+## ADR3: Use Node.js for Backend Development
+
+## ADR4: Adopt a Microservices Architecture
+
+The following microservices will be essential to achieve the required functionality: User Service, Authentication Service, Question Generator Service, and Statistics Service. Additional services may also be integrated as needed.
+
+## ADR5: Image Storage Strategy
 
 Three options were evaluated for storing images in our application:
 
