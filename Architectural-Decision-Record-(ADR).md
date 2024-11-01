@@ -1,5 +1,7 @@
 # ADR1: Use React for Frontend Development
 
+This course provided the basis for our frontend development: [Mern](https://github.com/john-smilga/mern-jobify-v2)
+
 # ADR2: Use MongoDB for Database Management
 
 # ADR3: Image Storage Strategy
